@@ -30,9 +30,9 @@ export default function Header({ onNavigate }: HeaderProps) {
       <div className="container flex h-16 items-center justify-between">
         {/* Logo */}
         <div className="flex items-center space-x-2">
-          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
-            <span className="text-white font-bold text-sm">P</span>
-          </div>
+          <div className="h-10 w-10 rounded-lg  flex items-center justify-center">
+  <img src="/favicon.png" alt="Logo" className="h-5 w-5" />
+</div>
           <span className="font-bold text-lg hidden sm:inline">Portfolio</span>
         </div>
 
